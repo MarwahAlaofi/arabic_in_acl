@@ -1,0 +1,343 @@
+language_raw,language_norm
+Abkhazian,abkhazian
+Acehnese,acehnese
+Adyghe,adyghe
+Afrikaans,afrikaans
+Albanian,albanian
+Alemannic,alemannic
+Amharic,amharic
+Amis,amis
+Angika,angika
+Arabic,arabic
+Aragonese,aragonese
+Arakanese,arakanese
+Aramaic,aramaic
+Armenian,armenian
+Aromanian,aromanian
+Arpitan,arpitan
+Assamese,assamese
+Asturian,asturian
+Atayal,atayal
+Atikamekw,atikamekw
+Avaric,avaric
+Awadhi,awadhi
+Aymara,aymara
+Azerbaijani,azerbaijani
+Balinese,balinese
+Bambara,bambara
+Bangla,bangla
+Banjar,banjar
+Banyumasan,banyumasan
+Bashkir,bashkir
+Basque,basque
+Batak Mandailing,batak mandailing
+Batak Toba,batak toba
+Bavarian,bavarian
+Belarusian,belarusian
+Belarusian (Taraškievica orthography),belarusian (taraskievica orthography)
+Betawi,betawi
+Bhojpuri,bhojpuri
+Bishnupriya,bishnupriya
+Bislama,bislama
+Bosnian,bosnian
+Breton,breton
+Buginese,buginese
+Bulgarian,bulgarian
+Burmese,burmese
+Cantonese,cantonese
+Catalan,catalan
+Cebuano,cebuano
+Central Bikol,central bikol
+Central Dusun,central dusun
+Central Kanuri,central kanuri
+Central Kurdish,central kurdish
+Chamorro,chamorro
+Chavacano,chavacano
+Chechen,chechen
+Cherokee,cherokee
+Cheyenne,cheyenne
+Chinese,chinese
+Church Slavic,church slavic
+Chuvash,chuvash
+Colognian,colognian
+Cornish,cornish
+Corsican,corsican
+Crimean Tatar,crimean tatar
+Croatian,croatian
+Czech,czech
+Dagbani,dagbani
+Danish,danish
+Dimli,dimli
+Dinka,dinka
+Divehi,divehi
+Doteli,doteli
+Dutch,dutch
+Dzongkha,dzongkha
+Eastern Mari,eastern mari
+Egyptian Arabic,egyptian arabic
+Emiliano-Romagnolo,emiliano romagnolo
+English,english
+Erzya,erzya
+Esperanto,esperanto
+Estonian,estonian
+Ewe,ewe
+Extremaduran,extremaduran
+Fanti,fanti
+Faroese,faroese
+Fiji Hindi,fiji hindi
+Fijian,fijian
+Finnish,finnish
+Fon,fon
+Frafra,frafra
+French,french
+Friulian,friulian
+Fula,fula
+Gagauz,gagauz
+Galician,galician
+Gan,gan
+Ganda,ganda
+Georgian,georgian
+German,german
+Ghanaian Pidgin,ghanaian pidgin
+Gilaki,gilaki
+Goan Konkani,goan konkani
+Gorontalo,gorontalo
+Gothic,gothic
+Greek,greek
+Guarani,guarani
+Guianan Creole,guianan creole
+Gujarati,gujarati
+Gun,gun
+Haitian Creole,haitian creole
+Hakka Chinese,hakka chinese
+Hausa,hausa
+Hawaiian,hawaiian
+Hebrew,hebrew
+Hindi,hindi
+Hungarian,hungarian
+Iban,iban
+Icelandic,icelandic
+Ido,ido
+Igala,igala
+Igbo,igbo
+Iloko,iloko
+Inari Sami,inari sami
+Indonesian,indonesian
+Ingush,ingush
+Interlingua,interlingua
+Interlingue,interlingue
+Inuktitut,inuktitut
+Inupiaq,inupiaq
+Irish,irish
+Italian,italian
+Jamaican Creole English,jamaican creole english
+Japanese,japanese
+Javanese,javanese
+Kabardian,kabardian
+Kabiye,kabiye
+Kabyle,kabyle
+Kalmyk,kalmyk
+Kannada,kannada
+Kara-Kalpak,kara kalpak
+Karachay-Balkar,karachay balkar
+Kashmiri,kashmiri
+Kashubian,kashubian
+Kazakh,kazakh
+Khmer,khmer
+Kikuyu,kikuyu
+Kinyarwanda,kinyarwanda
+Komering,komering
+Komi,komi
+Komi-Permyak,komi permyak
+Kongo,kongo
+Korean,korean
+Kotava,kotava
+Kurdish,kurdish
+Kusaal,kusaal
+Kyrgyz,kyrgyz
+Ladin,ladin
+Ladino,ladino
+Lak,lak
+Lao,lao
+Latgalian,latgalian
+Latin,latin
+Latvian,latvian
+Lezghian,lezghian
+Ligurian,ligurian
+Limburgish,limburgish
+Lingala,lingala
+Lingua Franca Nova,lingua franca nova
+Literary Chinese,literary chinese
+Lithuanian,lithuanian
+Livvi-Karelian,livvi karelian
+Lojban,lojban
+Lombard,lombard
+Low German,low german
+Low Saxon,low saxon
+Lower Sorbian,lower sorbian
+Luxembourgish,luxembourgish
+Macedonian,macedonian
+Madurese,madurese
+Maithili,maithili
+Malagasy,malagasy
+Malay,malay
+Malayalam,malayalam
+Maltese,maltese
+Manipuri,manipuri
+Manx,manx
+Māori,maori
+Marathi,marathi
+Mazanderani,mazanderani
+Minangkabau,minangkabau
+Mindong,mindong
+Mingrelian,mingrelian
+Minnan,minnan
+Mirandese,mirandese
+Moksha,moksha
+Mon,mon
+Mongolian,mongolian
+Moroccan Arabic,moroccan arabic
+Mossi,mossi
+Nahuatl,nahuatl
+Navajo,navajo
+Neapolitan,neapolitan
+Nepali,nepali
+Newari,newari
+Nias,nias
+Nigerian Pidgin,nigerian pidgin
+Norman,norman
+Northern Frisian,northern frisian
+Northern Sami,northern sami
+Northern Sotho,northern sotho
+Norwegian,norwegian
+Norwegian Nynorsk,norwegian nynorsk
+Novial,novial
+Nupe,nupe
+Nyanja,nyanja
+N’Ko,n’ko
+Obolo,obolo
+Occitan,occitan
+Odia,odia
+Old English,old english
+Oromo,oromo
+Ossetic,ossetic
+Pa'O,pa'o
+Paiwan,paiwan
+Palatine German,palatine german
+Pali,pali
+Pampanga,pampanga
+Pangasinan,pangasinan
+Pannonian Rusyn,pannonian rusyn
+Papiamento,papiamento
+Pashto,pashto
+Pennsylvania German,pennsylvania german
+Persian,persian
+Picard,picard
+Piedmontese,piedmontese
+Polish,polish
+Pontic,pontic
+Portuguese,portuguese
+Punjabi,punjabi
+Quechua,quechua
+Romanian,romanian
+Romansh,romansh
+Rundi,rundi
+Russia Buriat,russia buriat
+Russian,russian
+Rusyn,rusyn
+Sakizaya,sakizaya
+Samoan,samoan
+Samogitian,samogitian
+Sango,sango
+Sanskrit,sanskrit
+Santali,santali
+Saraiki,saraiki
+Sardinian,sardinian
+Saterland Frisian,saterland frisian
+Scots,scots
+Scottish Gaelic,scottish gaelic
+Serbian,serbian
+Serbo-Croatian,serbo croatian
+Shan,shan
+Shona,shona
+Sicilian,sicilian
+Silesian,silesian
+Simple English,simple english
+Sindhi,sindhi
+Sinhala,sinhala
+Slovak,slovak
+Slovenian,slovenian
+Somali,somali
+South Azerbaijani,south azerbaijani
+South Ndebele,south ndebele
+Southern Altai,southern altai
+Southern Dagaare,southern dagaare
+Southern Sotho,southern sotho
+Spanish,spanish
+Sranan Tongo,sranan tongo
+Standard Moroccan Tamazight,standard moroccan tamazight
+Sundanese,sundanese
+Swahili,swahili
+Swati,swati
+Swedish,swedish
+Sylheti,sylheti
+Tachelhit,tachelhit
+Tagalog,tagalog
+Tahitian,tahitian
+Tai Nuea,tai nuea
+Tajik,tajik
+Talysh,talysh
+Tamil,tamil
+Tarantino,tarantino
+Taroko,taroko
+Tatar,tatar
+Telugu,telugu
+Tetum,tetum
+Thai,thai
+Tibetan,tibetan
+Tigre,tigre
+Tigrinya,tigrinya
+Tok Pisin,tok pisin
+Toki Pona,toki pona
+Tongan,tongan
+Tsonga,tsonga
+Tswana,tswana
+Tulu,tulu
+Tumbuka,tumbuka
+Turkish,turkish
+Turkmen,turkmen
+Tuvinian,tuvinian
+Twi,twi
+Tyap,tyap
+Udmurt,udmurt
+Ukrainian,ukrainian
+Upper Sorbian,upper sorbian
+Urdu,urdu
+Uyghur,uyghur
+Uzbek,uzbek
+Venda,venda
+Venetian,venetian
+Veps,veps
+Vietnamese,vietnamese
+Vlax Romani,vlax romani
+Volapük,volapuk
+Võro,voro
+Walloon,walloon
+Waray,waray
+Wayuu,wayuu
+Welsh,welsh
+West Coast Bajau,west coast bajau
+West Flemish,west flemish
+Western Armenian,western armenian
+Western Frisian,western frisian
+Western Mari,western mari
+Western Punjabi,western punjabi
+Wolof,wolof
+Wu,wu
+Xhosa,xhosa
+Yakut,yakut
+Yiddish,yiddish
+Yoruba,yoruba
+Zeelandic,zeelandic
+Zhuang,zhuang
+Zulu,zulu
